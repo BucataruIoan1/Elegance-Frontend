@@ -1,0 +1,95 @@
+.programare-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 6rem 1.5rem 4.5rem;
+  background: var(--color-background);
+}
+
+.programare-container {
+  width: 100%;
+  max-width: 42rem;
+  text-align: center;
+}
+
+.programare-title {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  letter-spacing: 0.03em;
+  font-size: clamp(2.5rem, 4vw, 4.5rem);
+  margin-bottom: 0.6rem;
+}
+
+.programare-subtitle {
+  font-family: var(--font-sans);
+  color: var(--color-muted-foreground);
+  margin-bottom: 3.25rem;
+  line-height: 1.6;
+}
+
+.service-boxes {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-bottom: 3rem;
+}
+
+.programare-phone-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background: var(--color-card);
+  padding: 2rem 3rem;
+  text-decoration: none;
+  color: var(--color-foreground);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  cursor: pointer;
+}
+
+.programare-phone-card:hover {
+  transform: translateY(-2px);
+}
+
+.programare-phone-icon {
+  font-size: 1.5rem;
+}
+
+.programare-phone-number {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  font-size: 1.75rem;
+  letter-spacing: 0.06em;
+}
+
+@media (max-width: 520px) {
+  .service-boxes {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .programare-phone-card {
+    padding: 1.5rem 2rem;
+  }
+
+  .programare-phone-number {
+    font-size: 1.35rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .programare-page {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .programare-page {
+    padding-left: 6rem;
+    padding-right: 6rem;
+  }
+}
